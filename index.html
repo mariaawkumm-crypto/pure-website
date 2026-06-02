@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PURE.CSS Clone</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    display:flex;
+    font-family:Arial, Helvetica, sans-serif;
+    overflow-x:hidden;
+}
+
+/* Sidebar */
+.longdiv{
+    width:220px;
+    min-height:100vh;
+    background-color:#111;
+    color:white;
+    padding:15px;
+    position:fixed;
+    left:0;
+    top:0;
+}
+
+.longdiv h2{
+    text-align:center;
+    margin-bottom:15px;
+}
+
+.longdiv ul{
+    list-style:none;
+}
+
+.longdiv ul li{
+    padding:12px 15px;
+    border-bottom:1px solid #333;
+    cursor:pointer;
+}
+
+/* Main Content */
+.main{
+    margin-left:220px;
+    width:calc(100% - 220px);
+    min-height:100vh;
+    background-color:#d6d5d5;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.header{
+    margin-bottom:30px;
+}
+
+.main h1{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.main p{
+    font-size:20px;
+    line-height:1.6;
+}
+
+/* Buttons */
+.button{
+    margin-bottom:50px;
+}
+
+.btn{
+    padding:12px 20px;
+    border:none;
+    font-size:16px;
+    cursor:pointer;
+    border-radius:4px;
+}
+
+.get{
+    background-color:rgb(38, 38, 242);
+    color:white;
+}
+
+.view{
+    margin-left:15px;
+}
+
+/* Colored Boxes */
+.horizontal{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.clrdiv{
+    width:140px;
+    height:50px;
+    color:white;
+    font-weight:bold;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.base{
+    background-color:blue;
+}
+
+.grids{
+    background-color:rgb(95, 2, 95);
+}
+
+.forms{
+    background-color:rgb(67, 239, 67);
+}
+
+.buttons{
+    background-color:rgb(239, 17, 17);
+}
+
+.tables{
+    background-color:rgb(248, 89, 31);
+}
+
+.menus{
+    background-color:rgb(243, 165, 19);
+}
+
+/* ==========================
+   Mobile Responsive
+========================== */
+@media (max-width:768px){
+
+    body{
+        flex-direction:column;
+    }
+
+    .longdiv{
+        position:relative;
+        width:100%;
+        min-height:auto;
+        padding:10px;
+    }
+
+    .longdiv ul{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .longdiv ul li{
+        border:none;
+        padding:8px 10px;
+        font-size:14px;
+    }
+
+    .main{
+        margin-left:0;
+        width:100%;
+        padding:50px 15px;
+    }
+
+    .main h1{
+        font-size:28px;
+    }
+
+    .main p{
+        font-size:16px;
+    }
+
+    .button{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:10px;
+    }
+
+    .view{
+        margin-left:0;
+    }
+
+    .clrdiv{
+        width:45%;
+    }
+}
+
+@media (max-width:480px){
+
+    .main h1{
+        font-size:24px;
+    }
+
+    .main p{
+        font-size:15px;
+    }
+
+    .clrdiv{
+        width:100%;
+    }
+
+    .btn{
+        width:100%;
+        max-width:250px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="longdiv">
+    <h2>PURE</h2>
+
+    <ul>
+        <li>Get Started</li>
+        <li>Layouts</li>
+        <li>Base</li>
+        <li>Grids</li>
+        <li>Forms</li>
+        <li>Buttons</li>
+        <li>Tables</li>
+        <li>Menus</li>
+        <li>Tools</li>
+        <li>Customize</li>
+    </ul>
+</div>
+
+<div class="main">
+
+    <div class="header">
+        <h1>PURE.CSS</h1>
+
+        <p>
+            A set of small, responsive CSS modules
+            <br>
+            that you can use in every web project
+        </p>
+    </div>
+
+    <div class="button">
+        <button class="btn get">Get Started</button>
+        <button class="btn view">View on GitHub</button>
+    </div>
+
+    <div class="horizontal">
+        <div class="clrdiv base">Base</div>
+        <div class="clrdiv grids">Grids</div>
+        <div class="clrdiv forms">Forms</div>
+        <div class="clrdiv buttons">Buttons</div>
+        <div class="clrdiv tables">Tables</div>
+        <div class="clrdiv menus">Menus</div>
+    </div>
+
+</div>
+
+</body>
+</html>
